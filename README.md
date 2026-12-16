@@ -82,7 +82,6 @@ Set the matching provider key in `.env` before running each module:
 
 Learning reference: [shradha-khapra/agentic_agno](https://github.com/shradha-khapra/agentic_agno).
 
-This repository is an independently organized educational adaptation of the concepts and module layout in that public reference. It is not the upstream project. Please review the upstream repository's terms and licensing before reusing its original code or assets.
 
 ## Roadmap
 
