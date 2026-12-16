@@ -35,7 +35,7 @@ This repository brings together the learning modules represented in the public `
    ```bash
    python -m venv .venv
    # Windows PowerShell
-   .venv\Scripts\Activate.ps1
+   .venv\\Scripts\\Activate.ps1
    # macOS/Linux
    source .venv/bin/activate
    ```
@@ -77,11 +77,6 @@ Set the matching provider key in `.env` before running each module:
 - Never commit your real `.env` file or API keys.
 - The memory example writes to a local `agno.db` SQLite database.
 - Memory is not automatically cleared at startup; use the explicit reset helper in `memory.py` only when you intend to delete stored memory data.
-
-## Reference and attribution
-
-Learning reference: [shradha-khapra/agentic_agno](https://github.com/shradha-khapra/agentic_agno).
-
 
 ## Roadmap
 
